@@ -1,0 +1,33 @@
+/* join.css */
+body {background-color: #222;}
+#wrap{
+    border: solid 1px #fff;
+    width: 420px; 
+    margin: 0 auto;
+    padding: 100px 80px 0 ;}
+#wrap main {}
+#wrap main h1 {
+    width: 130px; height: 36px;
+    margin: 0 auto;
+}
+#wrap main h1 img {
+    width: 100%;
+}
+#wrap main .tab_menu {
+    display: flex;
+    gap:60px;
+    justify-content: center;
+    margin: 24px;
+}
+#wrap main .tab_menu .sign_in {
+    color:#fff;
+}
+#wrap main .tab_menu .active {
+    color:#fff;
+    border-bottom: solid 2px #1ED760;
+}
+#wrap main .email_join {}
+#wrap main .email_join h2{}
+#wrap main .email_join p {}
+#wrap main .or_join {}
+#wrap main .or_join p {}
