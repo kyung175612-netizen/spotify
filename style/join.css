@@ -20,14 +20,83 @@ body {background-color: #222;}
     margin: 24px;
 }
 #wrap main .tab_menu .sign_in {
+    color:#aaa;
+}
+#wrap main .tab_menu .sign_up {
+    color:#aaa;
+}
+/* -------------------------------가입 양식 */
+#wrap main form[name*=join] {
+    background-color: purple;
+}
+/* -------------------------------구글, 애플로 가입하기 */
+#wrap main .email_join p #user_email {
     color:#fff;
+    background-color:#222;
+    width: 100%; height: 40px;
+    border:1px solid #fff;
+}
+#wrap main .email_join #email_next_btn {
+    background-color: #1ED760;
+    width: 100%; height: 46px;
+    border-radius: 23px;
+}
+#wrap main form[name*=join] .or_join .google {
+    background-image:url(../images/google.svg);
+    display: block;
+    background-repeat: no-repeat;
+    color:#fff;
+    border-radius: 23px; 
+    border:1px solid #fff; width: 100%; line-height: 46px;
+    text-align: center;
+    margin-bottom: 10px;
+    background-position: 20px center;
+}
+#wrap main form[name*=join] .or_join .apple {
+    background-image: url(../images/apple.svg);
+    display: block;
+    background-repeat: no-repeat;
+    color: #fff;
+    border-radius: 23px;
+    border:1px solid #fff; width: 100%; line-height: 46px;
+    text-align: center;
+    background-position: 20px center;
+}
+#wrap main .email_join {}
+#wrap main .email_join h2{
+    color: #fff;
+    font-size: 0.75em;
+}
+#wrap main .or_join {}
+#wrap main .or_join p {
+    color:#fff;
+    font-size: 0.875em;
+    text-align: center;
 }
 #wrap main .tab_menu .active {
     color:#fff;
-    border-bottom: solid 2px #1ED760;
+    position: relative;
 }
-#wrap main .email_join {}
-#wrap main .email_join h2{}
-#wrap main .email_join p {}
-#wrap main .or_join {}
-#wrap main .or_join p {}
+#wrap main .tab_menu .active::after {
+    content: ''; display: block;
+    width: 20px; height: 2px;
+    background:linear-gradient(90deg, red, yellow, blue);
+    position: absolute; left:0; bottom:-10px;
+}
+#wrap main .tab_menu .active::before {
+    content: ''; display: block;
+    width: 20px; height: 2px;
+    background:linear-gradient(90deg,red, yellow, blue);
+    position: absolute; right:0; bottom:-10px;
+}
+#wrap main p{
+    color:#fff;
+    font-size: 0.75em;
+    text-align: center;
+}
+#wrap main .login_link {
+    color:#fff;
+    font-size:0.813em;
+    display: block;
+    text-align: center;
+}
