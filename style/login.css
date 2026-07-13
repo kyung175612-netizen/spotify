@@ -68,3 +68,23 @@ body{background-color: #222;}
     background-color: aqua;
     position: absolute; right:0; bottom:-10px;
 }
+/* 로그인 상태유지 디자인 */
+#wrap main form[name^=login] .login_y_g {
+    display: flex;
+    flex-flow: row nowrap !important;
+}
+#wrap main form[name^=login] .login_y_g #login_on {/* checkbox */
+    /* input:checkbox와 radio, select, option은 css 디자인 불가능 */
+    /* 다양한 디자인을 하기 위해선 배경이미지로 대체해서 보여줘야함 */
+    display: none;
+}  
+/* 체크박스의 상태가 체크되면 옆 라벨의 배경이미지를 on 상태로 변경 */
+#wrap main form[name^=login] .login_y_g #login_on:checked + label {
+background-image: url(../images/ON\ SET.svg);
+}
+#wrap main form[name^=login] .login_y_g label {
+    color:#fff;
+    background-image: url(../images/OFF\ SET.svg);
+    background-repeat: no-repeat;
+    padding-left: 20px;
+}
